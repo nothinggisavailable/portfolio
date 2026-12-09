@@ -8,7 +8,7 @@ Personal portfolio website built with React, TypeScript, Vite, and Tailwind CSS.
 - **Build Tool:** Vite
 - **Styling:** Tailwind CSS + shadcn/ui
 - **Animations:** Framer Motion
-- **Contact Form:** EmailJS + React Hook Form + Zod
+- **Contact Form:** Discord Webhook + React Hook Form + Zod
 
 ## Getting Started
 
